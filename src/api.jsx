@@ -1,7 +1,7 @@
 import axios from "axios";
 
 const API = axios.create({
-  baseURL: "http://localhost:5000/api/photo"
+  baseURL: "https://camara-app-backend-1.onrender.com/api/photo"
 });
 
 export const uploadPhoto = (image) =>
